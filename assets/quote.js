@@ -46,6 +46,7 @@
       zip: zip.value.trim(),
       email: email.value.trim(),
       jets_interest: jets ? jets.value : '',
+      promo: field('promo') ? field('promo').value : '',
       notes: field('notes').value.trim(),
       page: location.pathname,
       _subject: 'Jetted walk-in tub quote request (walkintubswithjets.com)',
