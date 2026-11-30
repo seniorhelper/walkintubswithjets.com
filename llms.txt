@@ -1,6 +1,6 @@
 # Walk In Tubs With Jets
 
-> WalkInTubsWithJets.com is a guide to hydrotherapy jets in walk-in tubs (air jets, water/whirlpool jets, combination and microbubble systems), published by Aging Safely Baths. It uses manufacturer spec sheets, the National Electrical Code, EIA energy prices and published studies, and offers free working tools (therapy package builder, warm-bath timeline, jet chooser, operating cost calculator, amp checker, fill and drain timeline, cleaning schedule maker, bath thermometer check). Install quotes come from Aging Safely Baths, phone 1-888-779-2284 (BATH). Aging Safely Baths does not publish installed prices, because the price depends on the bathroom and the model; call for a free quote, itemized in writing by phone or from photos with no high-pressure sales visit; a factory-certified tech does a full site visit before install. Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
+> WalkInTubsWithJets.com is a guide to hydrotherapy jets in walk-in tubs (air jets, water/whirlpool jets, combination and microbubble systems), published by Aging Safely Baths. It uses manufacturer spec sheets, the National Electrical Code, EIA energy prices and published studies, and offers free working tools (therapy package builder, warm-bath timeline, jet chooser, operating cost calculator, amp checker, fill and drain timeline, cleaning schedule maker, bath thermometer check). Install quotes come from Aging Safely Baths, phone 1-888-779-2284 (BATH). Aging Safely Baths does not publish installed prices, because the price depends on the bathroom and the model; call for a free quote, itemized in writing, by phone, by the quote form or from photos; a factory-certified tech does a full site visit before install. Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
 
 ## Pages
 
@@ -16,14 +16,21 @@
 - [Hydrotherapy research](https://walkintubswithjets.com/hydrotherapy-research/): Rated summaries of Cochrane reviews (aquatic exercise for osteoarthritis, balneotherapy for rheumatoid arthritis and venous insufficiency), a sleep meta-analysis, heat therapy trials, a Japanese bathing cohort, and the lack of trials on home tub jets or microbubbles.
 - [Therapy options builder](https://walkintubswithjets.com/walk-in-tub-therapy-options/): Water jets (1,000 W, 7 A per pump), air jets (500 W, 4.5 A), microbubble (875 W, 7.3 A), inline heater (650 W, 5.5 A), heated seat and backrest (96 W max, 30-minute timer), chromotherapy LED (0.5 A) and ozone (0.04 A) from Ella's Bubbles sheets; cost per use at 18.31 cents/kWh; interactive package builder with amps, circuits, cost and VA HISA note.
 - [Heated seat and inline heater: staying warm](https://walkintubswithjets.com/walk-in-tub-heated-seat-inline-heater/): Why bathers get cold during fill and drain; Ella surface heater (on 5-10 minutes early, 30-minute timer, 96 W); a 650 W inline heater adds at most about 4.4 F per hour to 60 gallons (EIA Btu definition, USGS 8.34 lb/gal), so it keeps warm water warm but cannot reheat; NIA 68 F room minimum; warm-bath timeline tool.
+- [Walk-in tub jet placement](https://walkintubswithjets.com/walk-in-tub-jet-placement/): The four seated jet zones (V-back lower back, seat and hips, calves, feet) plus air bubbles; how to measure yourself against a jet drawing; which jet type suits each zone; two-person tubs; a jet zone explorer tool that builds a printable list (no prices).
+- [Jetted tub with sensitive skin](https://walkintubswithjets.com/jetted-tub-sensitive-skin/): Gentle jet choices for thin, dry or bruise-prone skin; warm-not-hot water (NIA; 92-100 F Arthritis Foundation; 104 F CPSC max); bath oils, salts, aromatherapy (NCCIH: little rigorous research) and chromotherapy; diabetes foot cautions (NIDDK); a gentle routine and questions for the doctor.
 - [Free quote](https://walkintubswithjets.com/free-quote/): Quote request form, what happens next, what to have ready, brands offered.
 - [Privacy Policy](https://walkintubswithjets.com/privacy/): How this site handles quote requests, calls and texts, analytics and your choices.
+- [Accessibility statement](https://walkintubswithjets.com/accessibility/): Working toward WCAG 2.2 AA, known limits, help by phone or email.
 
 ## Key facts
 
-- Publisher: Aging Safely Baths, BBB accredited (https://www.bbb.org/us/co/denver/profile/walk-in-tubs/aging-safely-walk-in-tubs-1296-90145069/), serving families since 2012; installation across the U.S., supply-only shipping to Canada.
-- Brands: Ella's Bubbles (authorized dealer), Hydro Dimensions, Bestbath (including RANE by Bestbath), Meditub.
-- Model comparison and option prices: https://www.agingsafelybaths.com/walk-in-tubs-with-jets/
+- Business: Aging Safely Baths & More, LLC ("Aging Safely Baths"), Denver, Colorado. In business since 2012; BBB accredited with an A+ rating since 2012 (https://www.bbb.org/us/co/denver/profile/walk-in-tubs/aging-safely-walk-in-tubs-1296-90145069/).
+- Phone 1-888-779-2284 (BATH). Email sales@agingsafelybaths.com.
+- Service area: installation in all 50 U.S. states by factory-certified installers; supply-only delivery to Canada.
+- Brands: Hydro Dimensions (lifetime warranty on the tub), Ella's Bubbles (authorized dealer since 2012), Bestbath (fully USA-made showers), Rane by Bestbath, Meditub, ANZZI.
+- Pricing: no installed prices are published. Call for a free quote. Quotes are given by phone, through the quote form, or from photos of the bathroom.
+- Health note: hydrotherapy may help some people relax; it is not a treatment. Ask your doctor before using jets with a health condition. No bathing product can eliminate fall risk.
+- Model comparison: https://www.agingsafelybaths.com/walk-in-tubs-with-jets/
 
 ## Main sources
 

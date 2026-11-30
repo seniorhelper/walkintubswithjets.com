@@ -258,3 +258,25 @@ footer a{font-size:.95rem}
 @media (min-width:901px){.gnav a{font-size:.84rem;padding:.7rem .3rem}.gnav ul{gap:.1rem .1rem}}
 .ev-none{background:#f1f1f1;color:#3a3a3a}
 .opt-cost{color:var(--mid);font-weight:600;white-space:nowrap}
+/* Nov 2026: hero line + jet zone explorer + skin checker */
+.lead-line{font-size:1.15rem;color:var(--mid);margin:0 0 1rem;max-width:62ch}
+.pg-hero .btn-row{margin-bottom:.5rem}
+.jz{display:grid;grid-template-columns:260px 1fr;gap:1.2rem;align-items:start}
+.jz-fig{margin:0;text-align:center}
+.jz-fig svg{max-width:100%;height:auto}
+.jz-fig figcaption{font-size:.85rem;color:var(--mid)}
+.jz-dots g{fill:#9fb0c2;transition:fill .6s ease}
+.jz-dots g.on{fill:var(--gold)}
+.jz-btns{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.jz-b{font:inherit;font-weight:700;font-size:1rem;min-height:48px;padding:.55rem .9rem;border:2px solid var(--navy);border-radius:10px;background:#fff;color:var(--navy);cursor:pointer}
+.jz-b:hover{background:var(--soft)}
+.jz-b[aria-pressed=true]{background:var(--navy);color:#fff}
+.jz-b[aria-pressed=true]::before{content:"\2713  "}
+.jz-card{border:1px solid var(--line);border-radius:var(--r);padding:.9rem 1rem;margin:.6rem 0;background:var(--soft)}
+.jz-card h3{margin:0 0 .4rem;font-size:1.1rem}
+.jz-card p{margin:.25rem 0}
+.jz-hint{color:var(--mid)}
+.sk-q{border:1px solid var(--line);border-radius:var(--r);padding:.8rem 1rem;margin:0 0 .8rem}
+@media (max-width:700px){.jz{grid-template-columns:1fr}.jz-fig svg{width:200px}}
+@media (prefers-reduced-motion:reduce){.jz-dots g{transition:none}*{scroll-behavior:auto!important}}
+@media print{.jz-btns,.jz-actions,.jz-fig{display:none}}
