@@ -1,4 +1,4 @@
-/* Quote request: one FormSubmit AJAX POST, honeypot, time trap, success only on success:"true". */
+/* Quote request: one our lead server POST, honeypot, time trap, success only on success:"true". */
 (function () {
   var form = document.getElementById('quoteForm');
   if (!form) return;
@@ -54,7 +54,7 @@
       _captcha: 'false'
     };
     busy = true; btn.disabled = true; btn.textContent = 'Sending...'; show('', '');
-    fetch('https://formsubmit.co/ajax/' + to(), {
+    fetch('https://clients.eyetoad.com/lead/send.php', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify(payload)
